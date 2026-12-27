@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Difficult Customer Training: The Counter</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="A playable practice shift with three angry customers. You choose every sentence, see the anger rise or fall, and learn which words work.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 9 9'><rect width='9' height='9' rx='2' fill='%23ffce3d'/><path d='M2 3h5v1.4H2zM2 5.3h3v1.2H2z' fill='%230a1311'/></svg>">
+<link rel="stylesheet" href="style.css"></head>
+<body><div id="glow" aria-hidden="true"></div><div id="pics" aria-hidden="true"></div>
+<header><p id="clock"></p><button id="still" class="ico" aria-label="Moving pictures" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="yes" d="M9 7v10M15 7v10"/><path class="no" d="M9 6.5v11l9-5.5z"/></svg></button><button id="mute" class="ico" aria-label="Sound" aria-pressed="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 10v4h3l5 4V6L7 10z"/><path class="yes" d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/><path class="no" d="m16 10 4 4m0-4-4 4"/></svg></button><button id="leave" hidden>Leave</button></header>
+<main id="scene"><p id="meter" hidden></p><p id="you"></p><p id="who"></p><h1 id="line" tabindex="-1"></h1><p id="body"></p><p id="coach" role="status"></p><div id="acts" role="group" aria-label="What you do"></div></main>
+<main id="debrief" hidden></main>
+<noscript>This simulation needs JavaScript.</noscript>
+<script src="talk.js"></script><script src="it.js"></script><script src="sound.js"></script><script>if(document.documentElement.lang==="it"){document.title="Clienti difficili: il banco";for(const[q,a,t]of[["#still","aria-label","Immagini in movimento"],["#mute","aria-label","Suono"],["#acts","aria-label","Cosa fai"]])document.querySelector(q).setAttribute(a,t);document.querySelector("#leave").textContent="Esci"}</script><script src="ui.js"></script></body></html>
