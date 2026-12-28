@@ -33,6 +33,6 @@ The tests walk every path of every conversation. They check that each one ends, 
 
 ## How it was made
 
-The situations draw on published accounts from shop workers, and the advice on British and Irish safety guidance; the sources are listed at the end of `app/talk.js`. Fixed rules decide every reaction and no text is generated while you play. Calm and anger are design choices, not measurements.
+The situations draw on surveys and interviews with shop workers, and the advice on guidance from the UK Health and Safety Executive; the sources are listed at the end of `app/talk.js`. Fixed rules decide every reaction and no text is generated while you play. Calm and anger are design choices, not measurements.
 
 People, shop and orders are fictional. The pictures were generated on my own computer with FLUX.1 schnell, and only the face changes between moods. Font: Red Hat Display, SIL Open Font License. I designed the scenario and the rules, and built it with Claude Code.
