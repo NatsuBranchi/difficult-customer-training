@@ -43,4 +43,4 @@ The situations draw on surveys and interviews with shop workers, and the advice 
 
 People, shop and orders are fictional. The pictures were generated on my own computer with FLUX.1 schnell, and only the face changes between moods. Font: Red Hat Display, SIL Open Font License. I designed the scenario and the rules, and built it with Claude Code.
 
-Code: [MIT](LICENSE). Story, dialogue and pictures: all rights reserved.
+Code: [MIT](LICENSE). Pictures, texts and fonts have different terms: see [ASSETS.md](ASSETS.md).
